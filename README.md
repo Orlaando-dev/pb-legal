@@ -1,6 +1,6 @@
-# PrimeBot: terms and privacy
+# PostalBot: terms and privacy
 
-The website with PrimeBot's terms of service and privacy policy. GitHub Pages publishes whatever is
+The website with PostalBot's terms of service and privacy policy. GitHub Pages publishes whatever is
 on `main`:
 
 - Terms of Service: https://orlaando-dev.github.io/pb-legal/terms/
