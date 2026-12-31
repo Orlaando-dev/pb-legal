@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PostalBot: order anything on Discord</title>
   <meta name="description" content="Order anything from inside your Discord server. A real person makes it, and it’s delivered to your channel.">
-  <meta name="theme-color" content="#3c6194">
+  <meta name="theme-color" content="#22385a">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PostalBot">
   <meta property="og:title" content="Order anything. A real person makes it.">
@@ -34,58 +34,37 @@
         <a class="button plain" href="https://discord.gg/xr9GMpjW5R">Join our server</a>
       </div>
     </div>
-    <figure class="delivery">
-      <div class="chat">
-        <div class="message">
-          <img src="logo.png" alt="" width="42" height="42">
-          <div>
-            <p class="who">PostalBot <span>APP</span></p>
-            <p>Hey there <span class="at">@you</span>, your order of <code>a grilled cheese, cut diagonally (this is important)</code> was made by <strong>Pip</strong> and has arrived!</p>
-            <svg viewBox="0 0 400 210" role="img" aria-label="A grilled cheese sandwich on a plate, cut diagonally">
-              <rect width="400" height="210" fill="#38b6ff"/>
-              <rect y="150" width="400" height="60" fill="#ff914d"/>
-              <ellipse cx="200" cy="164" rx="150" ry="27" fill="#14223a" opacity=".25"/>
-              <ellipse cx="200" cy="154" rx="150" ry="27" fill="#fff"/>
-              <ellipse cx="200" cy="151" rx="112" ry="17" fill="#d5deea"/>
-              <g stroke-linejoin="round">
-                <g id="half">
-                  <path d="M88 146 184 146 184 50Z" fill="#8a4b1f" stroke="#8a4b1f" stroke-width="12"/>
-                  <path d="M96 143 181 143 181 58Z" fill="#f0b45c" stroke="#f0b45c" stroke-width="6"/>
-                  <path d="M122 130l24-24M142 134l28-28M162 136l12-12" stroke="#b86f2c" stroke-width="6" stroke-linecap="round"/>
-                  <path d="M80 140q6-6 12-12L184 36v14L98 137q-1 14-7 14t-6-9q-4 2-5-2Z" fill="#ffd21f"/>
-                </g>
-                <use href="#half" transform="matrix(-1 0 0 1 400 0)"/>
-              </g>
-              <path d="M140 44q-8-8 0-16t0-16M200 36q-8-8 0-16t0-16M260 44q-8-8 0-16t0-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
-            </svg>
-            <p>🐉 You got a new stamp for your collection: <strong>Dragon Express</strong> (Rare), signed by <strong>Pip</strong>!</p>
-            <p><strong>Have a great day!</strong></p>
-          </div>
-        </div>
-      </div>
-      <figcaption>An example of a delivery. Yours is as good as your imagination.</figcaption>
+    <figure>
+      <a href="delivery.webp"><img src="delivery.webp" width="980" height="861" alt="A delivery in Discord. PostalBot says that the order of Silvester firework was made by a volunteer and has arrived, with the note BOOM, a Bicycle Courier stamp and three pictures of fireworks."></a>
+      <figcaption>A real delivery from our server. We’ve hidden people’s names.</figcaption>
     </figure>
   </div>
 </div>
 
 <main>
   <section id="how">
-    <div class="wrap">
-      <h2>From order to delivery</h2>
-      <ol class="steps">
-        <li>
-          <h3>Place an order</h3>
-          <p>Type <code>/order</code> in your server and say what you’d like, up to 5 items at a time.</p>
-        </li>
-        <li>
-          <h3>A package handler makes it</h3>
-          <p>Our volunteers find or create pictures of what you asked for. See how far along it is with <code>/myorder</code>.</p>
-        </li>
-        <li>
-          <h3>It’s delivered to you</h3>
-          <p>Your order arrives in the channel where you placed it, with a stamp to collect. If you like it, leave your handler a <code>/review</code>.</p>
-        </li>
-      </ol>
+    <div class="wrap story">
+      <div>
+        <h2>From order to delivery</h2>
+        <ol class="steps">
+          <li>
+            <h3>Place an order</h3>
+            <p>Type <code>/order</code> in your server and say what you’d like, up to 5 items at a time.</p>
+          </li>
+          <li>
+            <h3>A package handler makes it</h3>
+            <p>Our volunteers find or create pictures of what you asked for. See how far along it is with <code>/myorder</code>.</p>
+          </li>
+          <li>
+            <h3>It’s delivered to you</h3>
+            <p>Your order arrives in the channel where you placed it, with a stamp to collect. If you like it, leave your handler a <code>/review</code>.</p>
+          </li>
+        </ol>
+      </div>
+      <figure>
+        <a href="order.webp"><img src="order.webp" width="860" height="635" loading="lazy" alt="The receipt PostalBot posts after an order: what was ordered, its status, the predicted wait time and its position in the queue, with buttons to cancel the order and read the rules."></a>
+        <figcaption>You get a receipt as soon as you order.</figcaption>
+      </figure>
     </div>
   </section>
 

@@ -1,10 +1,10 @@
 :root {
-  color-scheme: light dark;
-  --text: light-dark(#23262d, #e4e6eb);
-  --muted: light-dark(#5b616e, #a2a8b4);
-  --page: light-dark(#ffffff, #16181d);
-  --line: light-dark(#dfe2e8, #30343d);
-  --link: light-dark(#1f5fbf, #8ab4f8);
+  color-scheme: dark;
+  --text: #e9eef7;
+  --muted: #a9b6cb;
+  --page: #121a28;
+  --line: #30405a;
+  --link: #7cc8ff;
 }
 * { box-sizing: border-box; }
 body {
