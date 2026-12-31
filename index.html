@@ -3,27 +3,228 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PostalBot: Terms and Privacy</title>
-  <meta name="description" content="The terms of service and privacy policy of PostalBot, a role play bot for Discord.">
-  <link rel="stylesheet" href="style.css">
+  <title>PostalBot: order anything on Discord</title>
+  <meta name="description" content="Order anything from inside your Discord server. A real person makes it, and it’s delivered to your channel.">
+  <meta name="theme-color" content="#3c6194">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PostalBot">
+  <meta property="og:title" content="Order anything. A real person makes it.">
+  <meta property="og:description" content="Order anything from inside your Discord server. A real person makes it, and it’s delivered to your channel.">
+  <meta property="og:url" content="https://orlaando-dev.github.io/pb-legal/">
+  <meta property="og:image" content="https://orlaando-dev.github.io/pb-legal/logo.png">
+  <link rel="canonical" href="https://orlaando-dev.github.io/pb-legal/">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
-<header>
-  <strong>PostalBot</strong>
-  <a href="terms/">Terms of Service</a>
-  <a href="privacy/">Privacy Policy</a>
-</header>
+<div class="top">
+  <div class="airmail"></div>
+  <header class="wrap bar">
+    <a class="name" href="./"><img src="logo.png" alt="" width="40" height="40">PostalBot</a>
+    <a href="#how">How it works</a>
+    <a href="#stamps">Stamps</a>
+    <a href="#servers">For server owners</a>
+  </header>
+  <div class="wrap hero">
+    <div>
+      <h1><span>Order anything.</span> <span>A real person makes it.</span></h1>
+      <p>PostalBot is a free role play bot for Discord. Tell it what you’d like, and one of our volunteers puts it together and has it delivered to your channel.</p>
+      <div class="buttons">
+        <a class="button" href="https://discord.com/oauth2/authorize?client_id=1587737826576040139&amp;scope=bot+applications.commands&amp;permissions=52224">Add to your server</a>
+        <a class="button plain" href="https://discord.gg/xr9GMpjW5R">Join our server</a>
+      </div>
+    </div>
+    <figure class="delivery">
+      <div class="chat">
+        <div class="message">
+          <img src="logo.png" alt="" width="42" height="42">
+          <div>
+            <p class="who">PostalBot <span>APP</span></p>
+            <p>Hey there <span class="at">@you</span>, your order of <code>a grilled cheese, cut diagonally (this is important)</code> was made by <strong>Pip</strong> and has arrived!</p>
+            <svg viewBox="0 0 400 210" role="img" aria-label="A grilled cheese sandwich on a plate, cut diagonally">
+              <rect width="400" height="210" fill="#38b6ff"/>
+              <rect y="150" width="400" height="60" fill="#ff914d"/>
+              <ellipse cx="200" cy="164" rx="150" ry="27" fill="#14223a" opacity=".25"/>
+              <ellipse cx="200" cy="154" rx="150" ry="27" fill="#fff"/>
+              <ellipse cx="200" cy="151" rx="112" ry="17" fill="#d5deea"/>
+              <g stroke-linejoin="round">
+                <g id="half">
+                  <path d="M88 146 184 146 184 50Z" fill="#8a4b1f" stroke="#8a4b1f" stroke-width="12"/>
+                  <path d="M96 143 181 143 181 58Z" fill="#f0b45c" stroke="#f0b45c" stroke-width="6"/>
+                  <path d="M122 130l24-24M142 134l28-28M162 136l12-12" stroke="#b86f2c" stroke-width="6" stroke-linecap="round"/>
+                  <path d="M80 140q6-6 12-12L184 36v14L98 137q-1 14-7 14t-6-9q-4 2-5-2Z" fill="#ffd21f"/>
+                </g>
+                <use href="#half" transform="matrix(-1 0 0 1 400 0)"/>
+              </g>
+              <path d="M140 44q-8-8 0-16t0-16M200 36q-8-8 0-16t0-16M260 44q-8-8 0-16t0-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+            <p>🐉 You got a new stamp for your collection: <strong>Dragon Express</strong> (Rare), signed by <strong>Pip</strong>!</p>
+            <p><strong>Have a great day!</strong></p>
+          </div>
+        </div>
+      </div>
+      <figcaption>An example of a delivery. Yours is as good as your imagination.</figcaption>
+    </figure>
+  </div>
+</div>
+
 <main>
-<h1>PostalBot</h1>
-<p>PostalBot is a role play bot for Discord. You order anything you like, and real people make it for you as a picture or a link.</p>
-<ul>
-  <li><a href="terms/">Terms of Service</a>: the rules for using it</li>
-  <li><a href="privacy/">Privacy Policy</a>: what it stores about you, and how to have that deleted</li>
-</ul>
-<p>Questions? Ask in the <a href="https://discord.gg/xr9GMpjW5R">PostalBot support server</a>.</p>
+  <section id="how">
+    <div class="wrap">
+      <h2>From order to delivery</h2>
+      <ol class="steps">
+        <li>
+          <h3>Place an order</h3>
+          <p>Type <code>/order</code> in your server and say what you’d like, up to 5 items at a time.</p>
+        </li>
+        <li>
+          <h3>A package handler makes it</h3>
+          <p>Our volunteers find or create pictures of what you asked for. See how far along it is with <code>/myorder</code>.</p>
+        </li>
+        <li>
+          <h3>It’s delivered to you</h3>
+          <p>Your order arrives in the channel where you placed it, with a stamp to collect. If you like it, leave your handler a <code>/review</code>.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="album" id="stamps">
+    <div class="wrap">
+      <h2>Every delivery comes with a stamp</h2>
+      <p class="lead">There are 20 to collect, and some are a lot harder to get than others. Rare ones and better are signed by whoever made your order. See yours with <code>/stamps</code>.</p>
+      <div class="rarities">
+      <div class="rarity common">
+        <div>
+          <h3>Common</h3>
+          <p>60 in 100</p>
+        </div>
+        <ul class="stamps">
+          <li><div><b aria-hidden="true">🐌</b><span>Snail Mail</span></div></li>
+          <li><div><b aria-hidden="true">📦</b><span>Plain Cardboard</span></div></li>
+          <li><div><b aria-hidden="true">🫧</b><span>Bubble Wrap</span></div></li>
+          <li><div><b aria-hidden="true">📪</b><span>Sleepy Mailbox</span></div></li>
+          <li><div><b aria-hidden="true">🚲</b><span>Bicycle Courier</span></div></li>
+          <li><div><b aria-hidden="true">🌧️</b><span>Soggy Parcel</span></div></li>
+        </ul>
+      </div>
+      <div class="rarity uncommon">
+        <div>
+          <h3>Uncommon</h3>
+          <p>25 in 100</p>
+        </div>
+        <ul class="stamps">
+          <li><div><b aria-hidden="true">🐦</b><span>Carrier Pigeon</span></div></li>
+          <li><div><b aria-hidden="true">🦜</b><span>Porch Pirate</span></div></li>
+          <li><div><b aria-hidden="true">🌙</b><span>Night Shift</span></div></li>
+          <li><div><b aria-hidden="true">🧳</b><span>Lost Luggage</span></div></li>
+          <li><div><b aria-hidden="true">🚨</b><span>Speeding Ticket</span></div></li>
+        </ul>
+      </div>
+      <div class="rarity rare">
+        <div>
+          <h3>Rare</h3>
+          <p>10 in 100</p>
+        </div>
+        <ul class="stamps">
+          <li><div><b aria-hidden="true">🐙</b><span>Kraken Courier</span></div></li>
+          <li><div><b aria-hidden="true">🐉</b><span>Dragon Express</span></div></li>
+          <li><div><b aria-hidden="true">⏳</b><span>Time Traveler</span></div></li>
+          <li><div><b aria-hidden="true">🛸</b><span>Alien Abduction</span></div></li>
+        </ul>
+      </div>
+      <div class="rarity epic">
+        <div>
+          <h3>Epic</h3>
+          <p>4 in 100</p>
+        </div>
+        <ul class="stamps">
+          <li><div><b aria-hidden="true">👻</b><span>Phantom Package</span></div></li>
+          <li><div><b aria-hidden="true">🌋</b><span>Volcano Drop</span></div></li>
+          <li><div><b aria-hidden="true">👑</b><span>Royal Decree</span></div></li>
+        </ul>
+      </div>
+      <div class="rarity legendary">
+        <div>
+          <h3>Legendary</h3>
+          <p>1 in 100</p>
+        </div>
+        <ul class="stamps">
+          <li><div><b aria-hidden="true">🏆</b><span>Golden Parcel</span></div></li>
+          <li><div><b aria-hidden="true">🌌</b><span>Cosmic Delivery</span></div></li>
+        </ul>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>More than ordering</h2>
+      <div class="facts">
+        <div>
+          <h3>Send a secret gift</h3>
+          <p>Pick someone else in the order form and it’s delivered to them. They get the stamp, but they won’t find out who sent it. Don’t want any gifts? Turn them off with <code>/gifts</code>.</p>
+        </div>
+        <div>
+          <h3>Become a package handler</h3>
+          <p>Would you rather make the orders? When applications are open, use <code>/apply</code> in <a href="https://discord.gg/xr9GMpjW5R">our server</a>. A short course shows you how it works.</p>
+        </div>
+        <div>
+          <h3>It’s all pretend</h3>
+          <p>Nothing real is sold or shipped, and there’s nothing to pay for. You get pictures, links and a good laugh.</p>
+        </div>
+        <div>
+          <h3>A few house rules</h3>
+          <p>Keep orders friendly: nothing NSFW, offensive, political or dangerous. <code>/rules</code> has the full list. If something is wrong with a delivery, tell our staff with <code>/complain</code>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="album" id="servers">
+    <div class="wrap">
+      <h2>For server owners</h2>
+      <div class="facts">
+        <div>
+          <h3>It can’t read your chat</h3>
+          <p>In your server, PostalBot only sees the commands, buttons and forms people use with it. The <a href="privacy/">privacy policy</a> says what it stores.</p>
+        </div>
+        <div>
+          <h3>It only asks for what it needs</h3>
+          <p>To deliver, it has to view channels, send messages, embed links and attach files. It doesn’t need Administrator.</p>
+        </div>
+        <div>
+          <h3>You decide where it’s used</h3>
+          <p>Choose who can use the commands, and in which channels, under Server Settings &gt; Integrations.</p>
+        </div>
+        <div>
+          <h3>There’s nothing to set up</h3>
+          <p>Add it and it posts a short guide in your main chat. After that, anyone can place an order.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer>
-  <p>PostalBot is run by <a href="https://github.com/Orlaando-dev">Orlaando</a>. It isn't affiliated with or endorsed by Discord, any postal service or any other company.</p>
+
+<div class="airmail"></div>
+<section class="join">
+  <div class="wrap">
+    <h2>What will you order first?</h2>
+    <p>Add PostalBot to your server, or come and say hi in ours.</p>
+    <div class="buttons">
+      <a class="button" href="https://discord.com/oauth2/authorize?client_id=1587737826576040139&amp;scope=bot+applications.commands&amp;permissions=52224">Add to your server</a>
+      <a class="button plain" href="https://discord.gg/xr9GMpjW5R">Join our server</a>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <nav aria-label="Policies">
+    <a href="terms/">Terms of Service</a>
+    <a href="privacy/">Privacy Policy</a>
+  </nav>
+  <p>PostalBot is run by <a href="https://github.com/Orlaando-dev">Orlaando</a>. It isn’t affiliated with or endorsed by Discord, any postal service or any other company.</p>
 </footer>
 </body>
 </html>
